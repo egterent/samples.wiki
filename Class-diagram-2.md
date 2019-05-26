@@ -1,1 +1,1 @@
-[Class diagram 2](home/notes_project_class_diagram.pdf "Notes Project Class Diagram PDF")
+![Notes Progect Class Diagram](home/notes_project_class_diagram.png)
