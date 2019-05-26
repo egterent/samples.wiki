@@ -1,0 +1,1 @@
+[Class diagram](files/notes_project_class_diagram.pdf "Notes Project Class Diagram PDF")
